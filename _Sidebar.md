@@ -2,7 +2,7 @@
 * Home
 
 ### Dokumentationen
-* Stakeholder-Analysis
+* [Stakeholder-Analysis](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/002_Stakeholder-Analysis.md)
 * User-Guide
 * FAQ
 * Heuristiken nach Jakob Nielsen
