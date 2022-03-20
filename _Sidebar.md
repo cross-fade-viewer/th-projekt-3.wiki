@@ -1,5 +1,5 @@
 ### Startseite
-* Home
+* [Home](https://github.com/cross-fade-viewer/th-projekt-3/wiki)
 
 ### Dokumentationen
 * [Plan der Veröffentlichung](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/001_Plan-der-Ver%C3%B6ffentlichung.md)
