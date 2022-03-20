@@ -2,18 +2,18 @@
 * Home
 
 ### Dokumentationen
-* [Stakeholder-Analysis](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/002_Stakeholder-Analysis.md)
-* [User-Guide](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/003_User-Guide.md)
-* [FAQ](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/004_FAQ.md)
-* [Heuristiken nach Jakob Nielsen](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/005_Heuristiken_JakobNielsen.md)
-* [Plan der Veröffentlichung](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/Plan-der-Ver%C3%B6ffentlichung.md)
+* [Plan der Veröffentlichung](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/001_Plan-der-Ver%C3%B6ffentlichung.md)
+* [Stakeholder-Analysis](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/002_Stakeholder-Analysis.md)
+* [User-Guide](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/003_User-Guide.md)
+* [FAQ](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/004_FAQ.md)
+* [Heuristiken nach Jakob Nielsen](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/005_Heuristiken_JakobNielsen.md)
 
 ### ADR
-* [Template Alexandrian-pattern](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/adr/alexandrian-pattern.md)
-* [Package-Management-System](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/adr/001-Package-Management-System-choice.md)
-* [component-framework](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/adr/002-choose-component-framework.md)
-* [testing-framework](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/adr/003-choose-testing-framework.md)
-* [testing-framework-for-core](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/adr/004-choose-testing-framework-for-core.md)
+* [Template Alexandrian-pattern](https://github.com/yannic-bruegger/th-projekt-3/blob/main/deutsch/docs/adr/alexandrian-pattern.md)
+* [Package-Management-System](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/adr/001-Package-Management-System-choice.md)
+* [component-framework](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/adr/002-choose-component-framework.md)
+* [testing-framework](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/adr/003-choose-testing-framework.md)
+* [testing-framework-for-core](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/adr/004-choose-testing-framework-for-core.md)
 
 ### User-Tests
 * User-Test-Template EntwicklerInnen
