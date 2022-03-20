@@ -9,7 +9,7 @@
 * [Heuristiken nach Jakob Nielsen](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/005_Heuristiken_JakobNielsen.md)
 
 ### ADR
-* [Template Alexandrian-pattern](https://github.com/yannic-bruegger/th-projekt-3/blob/main/deutsch/docs/adr/alexandrian-pattern.md)
+* [Template Alexandrian-pattern](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/adr/alexandrian-pattern.md)
 * [Package-Management-System](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/adr/001-Package-Management-System-choice.md)
 * [component-framework](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/adr/002-choose-component-framework.md)
 * [testing-framework](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/adr/003-choose-testing-framework.md)
