@@ -16,7 +16,8 @@
 * [testing-framework-for-core](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/adr/004-choose-testing-framework-for-core.md)
 
 ### User-Tests
-* User-Test-Template EntwicklerInnen
-* User-Test-Template AnwenderInnen
-* User-Test Anwenderin Anna
-* User-Test Anwenderin Esther
+* [User-Test Planungen](https://github.com/cross-fade-viewer/th-projekt-3/wiki/User-Test-Planungen)
+* [User-Test-Template EntwicklerInnen](https://github.com/cross-fade-viewer/th-projekt-3/wiki/User-Test-Template-f%C3%BCr-EntwicklerInnen)
+* [User-Test-Template AnwenderInnen](https://github.com/cross-fade-viewer/th-projekt-3/wiki/User-Test-Template-f%C3%BCr-AnwenderInnen)
+* [User-Test Anwenderin Anna](https://github.com/cross-fade-viewer/th-projekt-3/wiki/User-Test-Anwenderin-Anna)
+* [User-Test Anwenderin Esther](https://github.com/cross-fade-viewer/th-projekt-3/wiki/User-Test-Anwenderin-Esther)
