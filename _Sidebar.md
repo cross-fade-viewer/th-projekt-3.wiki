@@ -5,8 +5,8 @@
 * [Plan der Veröffentlichung](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/001_Plan-der-Ver%C3%B6ffentlichung.md)
 * [Stakeholder-Analysis](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/002_Stakeholder-Analysis.md)
 * [User-Guide](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/003_User-Guide.md)
-* [FAQ](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/004_FAQ.md)
-* [Heuristiken nach Jakob Nielsen](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/005_Heuristiken_JakobNielsen.md)
+* [Heuristiken nach Jakob Nielsen](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/004_Heuristiken_JakobNielsen.md)
+* [Designentscheidungen](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/005_Designentscheidungen.md)
 
 ### ADR
 * [Template Alexandrian-pattern](https://github.com/yannic-bruegger/th-projekt-3/blob/main/docs/deutsch/adr/alexandrian-pattern.md)
